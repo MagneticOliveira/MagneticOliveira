@@ -90,4 +90,7 @@
  <a href ="#">
    <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
  </a>&nbsp;
+  <a href="#">
+   <img src="https://img.shields.io/badge/Apache_NetBeans-E5E7EB?style=for-the-badge&logo=apachenetbeans&logoColor=1B6AC6" alt="Apache NetBeans">
+  </a>&nbsp;
 </p>
